@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary / Logs
+*.tmp
+*.log
+*.bak
+~$*
+
+# Python / Node (if used later)
+__pycache__/
+*.pyc
+.venv/
+node_modules/
